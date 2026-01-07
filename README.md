@@ -1,6 +1,7 @@
 # [CA<sup>2</sup>ST: Cross-Attention in Audio, Space, and Time for Holistic Video Recognition](https://www.computer.org/csdl/journal/tp/5555/01/11224949/)
 
 This repository is the official implementation of the "CA<sup>2</sup>ST: Cross-Attention in Audio, Space, and Time for Holistic Video Recognition" (**IEEE TPAMI**)
+- CA<sup>2</sup>ST extends our previous work, [**CAST: Cross-Attention in Space and Time for Video Action Recognition**](https://github.com/KHU-VLL/CAST) ([NeurIPS 2023](https://neurips.cc/virtual/2023/poster/70748)), by introducing an additional **audio expert** and cross-attention across **audio, space, and time**.
 
 [![Journal](https://img.shields.io/badge/TPAMI-yellow)](https://www.computer.org/csdl/journal/tp/)
 [![arXiv](https://img.shields.io/badge/arXiv-2503.23447-red)](https://arxiv.org/abs/2503.23447)
